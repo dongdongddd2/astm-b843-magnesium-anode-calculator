@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dongdongddd2.github.io/astm-b843-magnesium-anode-calculator/sitemap.xml

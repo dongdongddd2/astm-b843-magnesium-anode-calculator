@@ -1,0 +1,33 @@
+# ASTM B843 / ISO 15589-1 / EN 12496 Magnesium Sacrificial Anode Bed Sizing Calculator & Open 58-SKU Dataset
+
+> Interactive, zero-dependency underground pipeline, well casing, and tank-ring galvanic anode groundbed sizing calculator and machine-readable 58-SKU specification dataset published by CathPro (Jiaozuo Huayu Magnesium Co., Ltd., established 2001).
+
+## Canonical Endpoints
+- Web Calculator (GitHub Pages): https://dongdongddd2.github.io/astm-b843-magnesium-anode-calculator/
+- Static Mirror (Hugging Face Space): https://cathpro-astm-b843-magnesium-calculator.hf.space/
+- Open 58-SKU Magnesium Dataset (JSON): ./astm_b843_magnesium_skus.json
+- Unlocked Engineering Sizing Workbook (XLSX): ./CathPro_ASTM_B843_Buried_Pipeline_Magnesium_Anode_Sizing_2026.xlsx
+- Direct Foundry Magnesium Portal: https://www.cathprocp.com/magnesium-anode-manufacturer-china.html
+
+## Core Engineering Capabilities
+- **Governing Standards**: ASTM B843 (Grade M1C High-Potential & Grade AZ63B/H1C Standard-Potential), ASTM G97, ASTM G57 (Wenner 4-Pin Soil Resistivity), ISO 15589-1 (On-Land Pipelines), EN 12496 / EN 12438, and AMPP / NACE SP0169.
+- **M1C High-Potential (`-1.72 V` vs CSE) vs AZ63B Standard-Potential (`-1.52 V` vs CSE) Automatic Comparison**:
+  - Evaluates net driving voltage `Delta E = E_c - E_a` against standard aerobic soil (`E_c = -0.85 V` vs Cu/CuSO4) or anaerobic sulfate-reducing bacteria (SRB) soil (`E_c = -0.95 V` vs Cu/CuSO4).
+  - Automatically warns when AZ63B (`Delta E = 0.67 V` aerobic / `0.57 V` SRB) lacks driving voltage in high-resistivity soils (`rho > 3,500 ohm-cm`), and warns when M1C (`-1.72 V`) risks coating cathodic disbondment (`< -1.20 V` IR-free per ISO 15589-1) and accelerated consumption in low-resistivity wet clay (`rho < 800 ohm-cm`).
+- **H.B. Dwight (1936) Prepackaged Groundbed Resistance & E.D. Sunde Multi-Anode Crowding**:
+  1. Models two-zone anode-to-earth resistance accounting for the wetted low-resistivity `75% Gypsum + 20% Bentonite + 5% Na2SO4` compacted chemical backfill column (`rho_bf = 50 ohm-cm`, diameter `d_c`, length `L_c`) in vertical boreholes or horizontal pipeline trenches at burial depth `h`.
+  2. Applies E.D. Sunde parallel multi-anode interference crowding resistance `R_N` for grouped groundbeds (`N_per_bed` anodes at center-to-center spacing `S` in meters) plus copper lead and header cable resistance (`#12 AWG`, `#10 AWG`, `6 mm2`, `10 mm2`, `16 mm2` XLPE/PVC or HMWPE).
+- **Dual Governing Anode Count & Soil-Driven Service Life**:
+  - `A = pi * OD * L` (`m2`), `I_req_mean = A * f_cm * i_bare` (`A`), `Q_total = I_req_mean * t_f * 8760 / 1000` (`kAh`).
+  - Single-anode soil-driven current `I_a = Delta E / R_a,eff`, actual service life `t_actual = (u * Q_unit * 1000) / (I_a * 8760)` (`years`), and governing anode count `N_gov = max(N_charge, N_current)` with recommended distributed pipeline station spacing (`m`).
+- **Public Weight & Trade Compliance Basis**:
+  - All 58 public CathPro magnesium SKUs (`HP 9D3`, `HP 17D3`, `HP 20D2`, `HP 32D3`, `HP 32D5`, `HP 48D5`, `HP 60 lb 4x4x60`, `AZ63B 17D3`, `AZ63B 32D5`, `MG14-009`, `HY-MG-S22-01`, and bare D/S/R series) report finished **Unit Gross Weight (`gross_mass_kg`, stating Bare or Prepackaged Unit Gross)**, **Nominal Unit Capacity (`nominal_unit_capacity_kah`)**, **Dimensions**, and **Total Shipment Gross Weight (`kg`)** in Fumigation-free plywood fumigation-free export plywood crates (`<= 1,500 kg` gross per crate).
+  - United States destination shipments of magnesium anodes are supplied strictly on `FOB Qingdao` or `EXW Jiaozuo` terms (US import AD/CVD duties for importer's account).
+
+## Official CathPro Technical Specifications & Direct Foundry RFQ
+- Magnesium Anode Foundry China: https://www.cathprocp.com/magnesium-anode-manufacturer-china.html
+- Prepackaged Bagged Magnesium Anodes (17D3 / 20D2 / 32D5 / 48D5): https://www.cathprocp.com/prepackaged-magnesium-anodes.html
+- Full Magnesium Anode Dimension & Capacity Tables: https://www.cathprocp.com/magnesium-anode-specifications.html
+- Cathodic Protection Test Stations & Shunt Terminals: https://www.cathprocp.com/cathodic-protection-test-stations.html
+- Direct Foundry WhatsApp Desk: +86 159 7878 1890 (https://wa.me/8615978781890)
+- Engineering RFQ Email: sales@cathprocp.com
