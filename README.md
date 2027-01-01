@@ -5,6 +5,8 @@
 [![Open Dataset](https://img.shields.io/badge/Open_Dataset-58_Magnesium_SKUs_JSON-0284c7)](./astm_b843_magnesium_skus.json)
 [![Direct Foundry RFQ](https://img.shields.io/badge/WhatsApp_Foundry_Desk-%2B86_159_7878_1890-15803d)](https://wa.me/8615978781890)
 
+**Ordering a prepackaged 32D5 for a buried pipeline?** CathPro supplies the factory-filled M1C anode with a copper lead and backfill as `PKG-HP-32D5`. The bare casting is `HP-32D5`. The nominal filled bag measures Ø203 × 711 mm. See the [model table](https://www.cathprocp.com/models/hp-32d5-magnesium-anode.html#mdl-dimensions) and [factory process, packing calculator and quotation request](https://dongdongddd2.github.io/astm-b843-m1c-az63b-9d3-17d3-32d5-48d5-prepackaged-magnesium-calculator/).
+
 Zero-dependency, browser-native onshore cathodic protection (CP) groundbed sizing calculator and open 58-SKU specification dataset comparing **ASTM B843 M1C High-Potential (`-1.72 V` vs CSE)** and **ASTM B843 AZ63B / H1C Standard-Potential (`-1.52 V` vs CSE)** magnesium sacrificial anodes for **buried oil, gas & water transmission pipelines, urban gas distribution networks, storage tank exterior soil rings, and well casings**.
 
 - **Live Web Calculator (GitHub Pages)**: <https://dongdongddd2.github.io/astm-b843-magnesium-anode-calculator/>
@@ -79,7 +81,9 @@ $$R_{\text{bank}} = R_N + \frac{R_{\text{lead}}}{N_b} + R_{\text{hdr}}, \qquad R
   - $Q_{\text{total}} = 3.447 \times 25 \times 8.760 = \mathbf{754.94\;\text{kAh}}$
 - **Soil & Groundbed**: $\rho = 2,800\;\Omega\cdot\text{cm}$ ($28\;\Omega\cdot\text{m}$), $E_c = -0.85\;\text{V vs CSE}$, Vertical banks of $N_b = 2$ anodes at $S = 3.0\;\text{m}$, $3.0\;\text{m}$ `#12 AWG` lead + $8.0\;\text{m}$ `10 mm²` header cable, $u = 0.85$:
 
-| CathPro Model SKU | Alloy & Supply Form | Dimensions (Body / Bag $\text{mm}$) | Unit Gross ($\text{kg}$) | Unit Cap. ($\text{kAh}$) | $R_{a,\text{eff}}$ ($\Omega$) | $I_a$ ($\text{mA}$) | $N_{\text{charge}}$ / $N_{\text{current}}$ | **Installed Qty ($N_b=2$)** | **Total Shipment Gross ($\text{kg}$)** |
+The calculator uses abbreviated references for the assemblies in this example. Use the [packaged order codes](https://www.cathprocp.com/prepackaged-magnesium-anodes.html#hp-32d5) for listed configurations. For an unlisted configuration such as AZ63B-32D5, send a drawing to check availability and request a quote. Weights and crate counts below are planning assumptions. Bag totals exclude the export crates.
+
+| Calculator reference | Alloy & Supply Form | Dimensions (Body / Bag $\text{mm}$) | Example unit gross ($\text{kg}$) | Unit Cap. ($\text{kAh}$) | $R_{a,\text{eff}}$ ($\Omega$) | $I_a$ ($\text{mA}$) | $N_{\text{charge}}$ / $N_{\text{current}}$ | **Installed Qty ($N_b=2$)** | **Example bag total ($\text{kg}$)** |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **`HP-32D5`** | M1C Prepackaged Bag | $140\times 127\times 521$ / $\varnothing 203\times 711$ | $33.6$ | $15.95$ | $15.52$ | $56.1$ | $56$ / $103$ | **104 pcs** ($52$ beds @ $192\;\text{m}$) | **3,494.4 kg** ($3$ crates) |
 | **`HP-32D3`** | M1C Slim Long Bag | $89\times 95\times 1149$ / $\varnothing 165\times 1346$ | $33.6$ | $15.95$ | $11.40$ | $76.3$ | $56$ / $76$ | **76 pcs** ($38$ beds @ $263\;\text{m}$) | **2,553.6 kg** ($2$ crates) |
@@ -87,13 +91,13 @@ $$R_{\text{bank}} = R_N + \frac{R_{\text{lead}}}{N_b} + R_{\text{hdr}}, \qquad R
 | **`HP-60-4X4X60`** | M1C Long Arid Bag | $102\times 102\times 1524$ / $\varnothing 178\times 1626$ | $56.0$ | $29.92$ | $9.89$ | $87.9$ | $30$ / $66$ | **66 pcs** ($33$ beds @ $303\;\text{m}$) | **3,696.0 kg** ($3$ crates) |
 | **`AZ63B-32D5`** | AZ63B Standard Bag | $140\times 146\times 470$ / $\varnothing 203\times 711$ | $33.6$ | $15.95$ | $15.51$ | $43.2$ | $56$ / $134$ | **134 pcs** ($67$ beds @ $149\;\text{m}$) | **4,502.4 kg** ($4$ crates) |
 
-**Engineering Takeaway**: At $\rho = 2,800\;\Omega\cdot\text{cm}$, end-of-life current output ($5.745\;\text{A}$) governs over $25\text{-year}$ charge mass across all $32\text{–}60\;\text{lb}$ models. Switching from stubby **`HP-32D5`** ($\varnothing 203 \times 711\;\text{mm}$ bag, $104\;\text{pcs} = 3,494.4\;\text{kg}$ gross) to slender long **`HP-32D3`** ($\varnothing 165 \times 1346\;\text{mm}$ bag, $76\;\text{pcs} = 2,553.6\;\text{kg}$ gross) cuts effective Dwight+Sunde groundbed resistance by **26.5%** and reduces required anode stations from $52$ to $38$ ($-26.9\%$ trenching and shipment gross weight).
+**Engineering Takeaway**: At $\rho = 2,800\;\Omega\cdot\text{cm}$, end-of-life current output ($5.745\;\text{A}$) governs over $25\text{-year}$ charge mass across all $32\text{–}60\;\text{lb}$ models. Switching from stubby **`HP-32D5`** ($\varnothing 203 \times 711\;\text{mm}$ bag, $104\;\text{pcs} = 3,494.4\;\text{kg}$ gross) to slender long **`HP-32D3`** ($\varnothing 165 \times 1346\;\text{mm}$ bag, $76\;\text{pcs} = 2,553.6\;\text{kg}$ gross) cuts effective Dwight+Sunde groundbed resistance by **26.5%** and reduces required anode stations from $52$ to $38$. In this example, both the station count and the combined weight of the filled bags decrease by 26.9%. Excavation requirements and packed shipping weights depend on the site layout and packing plan.
 
 ---
 
 ## 3. Public Weight Basis & US Destination Trade Compliance
 
-1. **Gross Weight & Packaging Basis**: All public CathPro SKU tables and BOM exports report finished **Unit Gross Weight ($\text{kg}$)** (explicitly distinguishing bare cast gross weight vs prepackaged `75/20/5` cotton-bag gross weight per SKU), **Nominal Unit Capacity ($\text{kAh}$)**, **Dimensions**, and **Total Shipment Gross Weight ($\text{kg}$)** packed in **Fumigation-free plywood** fumigation-free export plywood crates ($\le 1,500\;\text{kg}$ gross per crate).
+1. **Gross weight and packing.** The quote specifies the finished bag weight for the chosen cable and backfill. Confirm the number of bags per crate and the shipping weight against the packing plan. Each fumigation-free plywood crate is limited to 1,500 kg including the crate itself.
 2. **United States Destination Compliance**: United States destination shipments of magnesium anodes are supplied strictly on **`FOB Qingdao`** or **`EXW Jiaozuo`** terms (US import AD/CVD duties for importer's account). Non-US international destinations support `EXW Jiaozuo`, `FOB Qingdao`, `CFR`, and `CIF`.
 
 ---
